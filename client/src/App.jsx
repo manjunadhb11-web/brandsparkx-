@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Outlet } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Layout from './components/Layout';
 import Landing from './pages/Landing';
 
@@ -52,6 +53,7 @@ function App() {
             <Route path="security" element={<SecurityLogs />} />
           </Route>
         </Routes>
+        <SpeedInsights />
     </Router>
   );
 }
